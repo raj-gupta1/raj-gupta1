@@ -1,19 +1,8 @@
 # Raj Gupta
 
 <p align="left">
-  <strong>Forward Deployed AI Engineer & Founding AI Systems Architect</strong><br>
-  <em>Specializing in Agentic Workflows, Post-Training Alignment (DPO/RLHF), Low-Latency Inference, and Deterministic Evals.</em>
-</p>
+  <strong>Building..</strong><br>
 
-<p align="left">
-  <a href="https://portfoliowebsiteraj.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/raj-gupta-7073/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://huggingface.co"><img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="HuggingFace" /></a>
-  <a href="https://medium.com/@raj_shinigami"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="mailto:rajmanmauji@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
----
 
 ## 🔬 Systems & Engineering Stack
 
@@ -76,11 +65,3 @@
 - Implemented streaming SSE (Server-Sent Events) for real-time agent execution state visibility.
 
 ---
-
-## 📬 Direct Contact
-
-I partner with **early-stage founders, frontier AI labs, and high-growth engineering teams** building mission-critical agentic infrastructure.
-
-- **Focus:** Founding AI Engineer roles, FDE consulting contracts, and LLM Post-Training / Alignment Architecture.
-- **Direct Mail:** [rajmanmauji@gmail.com](mailto:rajmanmauji@gmail.com)
-- **Schedule Discussion:** [LinkedIn Profile](https://www.linkedin.com/in/raj-gupta-7073/)
