@@ -37,31 +37,10 @@
 
 ## 💼 Current Role
 
-### **Supernal AI** — *Senior AI Forward Deployed Engineer*
-*Present*
+### Senior AI FDE @ **Supernal AI** 
 - Deployed full-lifecycle enterprise AI operating systems across energy, real estate, and digital media, leading client engagements with an **average contract value of $175,000**.
 - Split engineering throughput across **60% production-grade coding** (model serving, latency optimization, eval pipelines) and **40% technical systems architecture** directly with founding teams and CXOs.
 - Engineered continuous-learning feedback loops integrating automated regression evals directly into production CI/CD pipelines.
 
 ---
 
-## 🚀 Benchmark Implementations & Flagship Builds
-
-### 📈 **[Kalkei.com](https://kalkei.com)** — High-Throughput Prediction Market Analytics
-*Forecasting terminal ingesting structured and unstructured data streams across Polymarket and Kalshi.*
-- Ingests high-frequency signals across breaking news feeds, social sentiment, on-chain whale wallets, and order book shifts.
-- Yields a **~92% historical prediction accuracy** on target event classifications using time-series forecasting combined with LLM sentiment extraction.
-- Engineered with an asynchronous FastAPI backend and optimized vector indexing for real-time market event correlation.
-
-### 🏛️ **[VedaGPT](https://github.com/rajgupta2019)** — Multilingual Domain Adaptation & RAG Harness
-*Continuous pre-training, fine-tuning, and deterministic RAG pipeline for ancient Indian literature.*
-- Curated, tokenized, and aligned multilingual corpora across Sanskrit, Hindi, and English covering primary Vedic texts.
-- Applied **PEFT (QLoRA) and Unsloth** for parameter-efficient adaptation, reducing GPU memory requirements during training by **65%**.
-- Benchmarked retrieval accuracy using custom **RAGAS** evaluation suites for semantic faithfulness and context recall.
-
-### ⚡ **[Kalkei Mail](https://github.com/rajgupta2019)** — Autonomous Agentic Workspace
-*Full-stack email client powered by UI-controlling multi-agent orchestrators (Next.js + FastAPI).*
-- Built tool-calling interfaces enabling LLM agents to execute deterministic inbox actions: contextual thread triage, reply generation, and automated folder filtering.
-- Implemented streaming SSE (Server-Sent Events) for real-time agent execution state visibility.
-
----
