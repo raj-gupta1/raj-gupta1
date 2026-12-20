@@ -1,30 +1,10 @@
 # Raj Gupta
 
 <p align="left">
-  <strong>Building..</strong><br>
+  <strong>Building AI Employees </strong><br>
 
+---
 
-## 🔬 Systems & Engineering Stack
-
-```
-           [ Client Interface: WhatsApp / REST / Webhooks ]
-                                  │
-                                  ▼
-      [ Agent Orchestrator: Multi-Agent State Machine / DSPy / GEPA ]
-            │                                           │
-            ▼                                           ▼
-[ Tool Calling & Execution ]                [ Deterministic Eval Gate ]
-  • Supabase / pgvector                       • RAGAS & Context Precision
-  • FastAPI Async Runtime                     • LLM-as-a-Judge Harnesses
-  • Cloudflare Edge Workers                   • EleutherAI Benchmark Evals
-            │                                           │
-            └─────────────────┬─────────────────────────┘
-                              ▼
-            [ Quantized Inference / Fine-Tuned LLMs ]
-              • SFT / PEFT (LoRA/QLoRA) via Unsloth
-              • Post-Training Alignment (DPO / RLHF)
-              • Quantization: PTQ & QAT (INT4 / INT8)
-```
 
 | Layer | Technologies & Implementations |
 | :--- | :--- |
