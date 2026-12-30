@@ -10,7 +10,7 @@
 | :--- | :--- |
 | **Model Adaptation & Optimization** | Unsloth, PEFT (LoRA / QLoRA), Supervised Fine-Tuning (SFT), PTQ & QAT Quantization, Hugging Face Transformers |
 | **Alignment & Agentic Control** | Direct Preference Optimization (DPO), RLHF, DSPy (Compiled Prompt Programs), GEPA, Multi-Agent Tool Routing |
-| **RAG, Retrieval & Evaluation** | RAGAS (Faithfulness / Answer Relevance), EleutherAI Eval Harness, LLM-as-a-Judge, VectorDBs (pgvector, Qdrant, Supabase) |
+| **RAG, Retrieval & Evaluation** | RAGAS (Faithfulness / Answer Relevance), Eval Harness, LLM-as-a-Judge, VectorDBs (pgvector, Qdrant, MongoDB) |
 | **Distributed Backend & Production** | FastAPI (Async streaming), Docker, PostgreSQL, Supabase, Railway, Cloudflare Workers, AWS, CI/CD |
 
 ---
